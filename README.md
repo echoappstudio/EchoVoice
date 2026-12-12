@@ -6,12 +6,12 @@
 
 <p align="center">Text to speech in your own voice, on your Mac. Paste any script, pick a voice you saved, and generate audio, with no cloud and no Terminal.</p>
 
-<p align="center"><a href="https://github.com/9phfr6dsw4-dotcom/EchoVoice/releases/latest"><strong>Download the latest release</strong></a> · macOS 26+ · Apple Silicon</p>
+<p align="center"><a href="https://github.com/echoappstudio/EchoVoice/releases/latest"><strong>Download the latest release</strong></a> · macOS 26+ · Apple Silicon</p>
 
 <p align="center">
-  <a href="https://github.com/9phfr6dsw4-dotcom/EchoVoice/releases/latest"><img src="https://img.shields.io/github/v/release/9phfr6dsw4-dotcom/EchoVoice?display_name=tag" alt="Latest release"></a>
+  <a href="https://github.com/echoappstudio/EchoVoice/releases/latest"><img src="https://img.shields.io/github/v/release/echoappstudio/EchoVoice?display_name=tag" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/macOS-26%2B-black?logo=apple" alt="macOS 26 or later">
-  <a href="https://github.com/9phfr6dsw4-dotcom/EchoVoice/actions/workflows/macos-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/9phfr6dsw4-dotcom/EchoVoice/macos-ci.yml?branch=main&amp;label=macOS%20CI" alt="macOS CI status"></a>
+  <a href="https://github.com/echoappstudio/EchoVoice/actions/workflows/macos-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/echoappstudio/EchoVoice/macos-ci.yml?branch=main&amp;label=macOS%20CI" alt="macOS CI status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
 </p>
 
@@ -26,23 +26,17 @@
 - **Saved automatically** as WAV files in Downloads → EchoVoice, or a folder you choose.
 - **Easy on your Mac.** The model loads when you need it and releases its memory after a few idle minutes.
 - **Private.** Everything runs on your Mac. The internet is used to download the voice model, and to check GitHub for a new version of EchoVoice. Your voices, scripts and audio are never uploaded.
+- **Pearl Editorial look.** Warm ivory, a deep teal accent and editorial type, with Generate, Voices, Recordings and Settings along the top (⌘1 to ⌘4).
 
-EchoVoice runs Breeze TTS 2 (8-bit) locally on Apple Silicon, using your reference clip and its exact transcript. Existing voices and audio stay available. New takes of Qwen or Chatterbox recordings use Breeze and will sound different.
-
-## Pearl Editorial
-
-Warm ivory surfaces, a deep teal accent, editorial typography, and top navigation give EchoVoice a focused workspace. The script editor sits beside its voice controls; Voices, Recordings, and Settings share the same design. Existing voices, audio, scripts, settings, and models carry over.
-
-Native captures of all four screens at the default, minimum and a large full-screen window size are produced by CI using an isolated fictional library. The `EchoVoice-design-captures` artifact is attached to each CI run.
+Recordings made with the retired Qwen and Chatterbox engines stay playable; a new take of one uses Breeze and sounds different.
 
 ## Install
 
-1. Download `EchoVoice.zip` from the [latest release](https://github.com/9phfr6dsw4-dotcom/EchoVoice/releases/latest) and unzip it.
-2. Drag **EchoVoice** into **Applications** (choose **Replace** when updating).
-3. Open it. EchoVoice is Developer ID signed and notarized by Apple. If macOS asks whether to open an app downloaded from the internet, choose **Open**.
-4. The first time you generate audio, the voice model downloads once (a few GB). You can also start the download from the Generate page or Settings.
+1. Download `EchoVoice.zip` from the [latest release](https://github.com/echoappstudio/EchoVoice/releases/latest) and unzip it.
+2. Drag **EchoVoice** into **Applications**, then open it. It is signed and notarized by Apple.
+3. The first time you generate audio, the voice model downloads once (a few GB). You can also start the download from the Generate page or Settings.
 
-From 0.6.0 on, EchoVoice updates itself: it checks for a new version when it starts and every hour, and installs it once no voice is being made. **Check for Updates…** is in the app menu, and the **Settings** page has the options. The 0.8.0 signing change may ask you to allow the microphone once more when recording a voice.
+EchoVoice updates itself: it checks for a new version when it starts and every hour, and installs it once no voice is being made. **Check for Updates…** is in the app menu, and the **Settings** page has the options.
 
 You need an Apple Silicon Mac with macOS 26. 16 GB of memory is comfortable.
 
